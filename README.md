@@ -4,7 +4,7 @@
 
 | 项目 | 当前值 |
 | --- | --- |
-| 当前版本 | 1.1.28 |
+| 当前版本 | `v1.1.28` |
 | Release 状态 | Latest |
 | 安装包 | [guanhong-go-1.1.28-setup.exe](https://github.com/Yituojuanjuana/clicker-assistant-releases/releases/download/v1.1.28/guanhong-go-1.1.28-setup.exe) |
 | 主程序 | [guanhong-go.exe](https://github.com/Yituojuanjuana/clicker-assistant-releases/releases/download/v1.1.28/guanhong-go.exe) |
